@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dpli6yyli116f"]
+
+[ext_resource type="Script" uid="uid://b5mqa64el2da6" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=707539067]
+script = ExtResource("1_ig7tw")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1731512404]
+
+[node name="Host" type="Button" parent="CanvasLayer" unique_id=374599541]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "HOST"
+
+[node name="SpawnPoint" type="Node2D" parent="." unique_id=1121699944]
+position = Vector2(520, 300)
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=69069486]
+_spawnable_scenes = PackedStringArray("uid://dvx4wiig6eova")
+spawn_path = NodePath("..")
+
+[connection signal="pressed" from="CanvasLayer/Host" to="." method="_on_host_pressed"]
+[connection signal="spawned" from="MultiplayerSpawner" to="." method="_on_multiplayer_spawner_spawned"]
