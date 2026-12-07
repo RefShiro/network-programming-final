@@ -7,7 +7,7 @@
 [sub_resource type="CanvasTexture" id="CanvasTexture_ig7tw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bfdir"]
-size = Vector2(1081, 20)
+size = Vector2(1151.5, 20)
 
 [node name="Main" type="Node2D" unique_id=707539067]
 script = ExtResource("1_ig7tw")
@@ -20,7 +20,7 @@ offset_bottom = 8.0
 text = "HOST"
 
 [node name="SpawnPoint" type="Node2D" parent="." unique_id=1121699944]
-position = Vector2(520, 300)
+position = Vector2(569, 536)
 
 [node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=69069486]
 _spawnable_scenes = PackedStringArray("uid://dvx4wiig6eova")
@@ -31,12 +31,12 @@ spawn_path = NodePath("..")
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1049968874]
 modulate = Color(0, 0, 0, 1)
 material = SubResource("CanvasItemMaterial_yih1u")
-position = Vector2(579, 485)
-scale = Vector2(1081.9158, 22.744886)
+position = Vector2(575.00006, 636)
+scale = Vector2(1152, 22.668)
 texture = SubResource("CanvasTexture_ig7tw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=185323733]
-position = Vector2(578.5, 485)
+position = Vector2(575.25, 636)
 shape = SubResource("RectangleShape2D_bfdir")
 
 [connection signal="pressed" from="CanvasLayer/Host" to="." method="_on_host_pressed"]
