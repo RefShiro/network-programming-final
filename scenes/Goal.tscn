@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cuj3owdhjnk6o"]
+
+[ext_resource type="Texture2D" uid="uid://dbo1ts6tt3ivs" path="res://assets/images/sprites/Goal.png" id="1_grq7m"]
+[ext_resource type="Script" uid="uid://ck3yfppgxxhks" path="res://scenes/goal.gd" id="1_sos67"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yih1u"]
+size = Vector2(26.25188, 27.625841)
+
+[node name="Node2D" type="Node2D" unique_id=1308727068]
+
+[node name="Goal" type="Area2D" parent="." unique_id=84124779]
+script = ExtResource("1_sos67")
+
+[node name="Sprite2D" type="Sprite2D" parent="Goal" unique_id=561934301]
+texture = ExtResource("1_grq7m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Goal" unique_id=1035002642]
+position = Vector2(-0.5424806, 0.0128468275)
+rotation = 0.8134708
+shape = SubResource("RectangleShape2D_yih1u")
+
+[node name="Label" type="Label" parent="Goal" unique_id=165662420]
+offset_left = 125.0
+offset_top = 37.0
+offset_right = 165.0
+offset_bottom = 60.0
+text = "YOU WIN!"
+
+[connection signal="body_entered" from="Goal" to="Goal" method="_on_body_entered"]
