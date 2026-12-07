@@ -23,6 +23,8 @@ position = Vector2(569, 536)
 _spawnable_scenes = PackedStringArray("uid://dvx4wiig6eova")
 spawn_path = NodePath("..")
 
+[node name="Node2D" parent="MultiplayerSpawner" unique_id=464201643]
+
 [node name="levelRoot" parent="." unique_id=21774654 instance=ExtResource("2_0wfyh")]
 
 [connection signal="pressed" from="CanvasLayer/Host" to="." method="_on_host_pressed"]

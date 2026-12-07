@@ -3,9 +3,9 @@ extends CharacterBody2D
 func _enter_tree() -> void:
 	set_multiplayer_authority(name.to_int())
 
-const SPEED = 505.0
-const MIN_JUMP = -600.0
-const MAX_JUMP = -1400.0
+const SPEED = 400
+const MIN_JUMP = -400.0
+const MAX_JUMP = -900.0
 const CHARGE_RATE = 20
 var jump_height = MIN_JUMP
 @onready var slime: Sprite2D = $Sprite2D
