@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dunmfckerjrmo"
-path="res://.godot/imported/promeia-pyjama-kiryupa-v0-motrcdl0ilbh1.webp-b007df491aa54666293327d20bd8d6fc.ctex"
+uid="uid://cnmaul7uwhs0e"
+path="res://.godot/imported/Slime-Sheet.png-45bb0383a55bad02b9fdf7c4b35223ff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://promeia-pyjama-kiryupa-v0-motrcdl0ilbh1.webp"
-dest_files=["res://.godot/imported/promeia-pyjama-kiryupa-v0-motrcdl0ilbh1.webp-b007df491aa54666293327d20bd8d6fc.ctex"]
+source_file="res://assets/images/sprites/Slime-Sheet.png"
+dest_files=["res://.godot/imported/Slime-Sheet.png-45bb0383a55bad02b9fdf7c4b35223ff.ctex"]
 
 [params]
 
