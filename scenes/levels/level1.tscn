@@ -146,9 +146,13 @@ tile_set = SubResource("TileSet_bfdir")
 position = Vector2(-11, -5)
 
 [node name="Goal" parent="." unique_id=1308727068 instance=ExtResource("3_dd0lh")]
-position = Vector2(1040, 73)
+position = Vector2(1060, 80)
+metadata/_edit_group_ = true
 
-[node name="Label" parent="Goal/Goal" parent_id_path=PackedInt32Array(1308727068, 84124779) index="2" unique_id=165662420]
+[node name="Goal" parent="Goal" index="0" unique_id=84124779]
+metadata/_edit_group_ = true
+
+[node name="Label" parent="Goal/Goal" index="2" unique_id=165662420]
 visible = false
 offset_left = -616.0
 offset_top = -41.0

@@ -10,6 +10,7 @@ size = Vector2(26.25188, 27.625841)
 
 [node name="Goal" type="Area2D" parent="." unique_id=84124779]
 script = ExtResource("1_sos67")
+metadata/_edit_group_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="Goal" unique_id=561934301]
 texture = ExtResource("1_grq7m")
@@ -25,5 +26,6 @@ offset_top = 37.0
 offset_right = 165.0
 offset_bottom = 60.0
 text = "YOU WIN!"
+metadata/_edit_use_anchors_ = true
 
 [connection signal="body_entered" from="Goal" to="Goal" method="_on_body_entered"]
